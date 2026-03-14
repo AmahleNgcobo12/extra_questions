@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2 id="ama">My first page</h2>
+    <h2 onclick="amILazy(this)" id="amahle">Am I going to study today?</h2>
+
+    <p id="demo"></p>
+
+    
+
+    <script>
+        document.getElementById("demo").innerHTML = "Hello JavaScript!";
+        document.getElementById("ama").style.color = "red";
+
+        function amILazy(no) {
+            no.innerHTML = "eish ahh, next time, next time";
+            no.style.color = "blue";
+        }
+
+
+    </script>
+</body>
+</html>
